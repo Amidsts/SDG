@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "build": "rm -rf ./dist && rm -rf error.log && tsc",
-    "start:dev": "ts-node-dev src/app.ts",
-    "start": "npm run build && node dist/app.js"
+    "build": "node init && rm -rf ./dist && rm -rf error.log && tsc",
+    "start:dev": "node init && ts-node-dev src/app.ts",
+    "start": "node init && npm run build && node dist/app.js"
   },
   "keywords": [],
   "author": "",
@@ -21,6 +21,7 @@
     "jsonwebtoken": "^9.0.0",
     "mongoose": "^6.9.2",
     "morgan": "^1.10.0",
+    "node-fetch": "^3.3.2",
     "winston": "^3.8.2"
   },
   "devDependencies": {
